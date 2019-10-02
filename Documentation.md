@@ -59,7 +59,7 @@ final class Home
 }
 ```
 
-## Complete demonstration of use
+Complete demonstration of use:
 ```php
 <?php
 
@@ -121,7 +121,7 @@ final class Home
 
 ```
 
-## Latte template
+Latte template:
 ```html
 <p n:if="$message">{$message}</p>
 
