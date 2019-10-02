@@ -1,13 +1,9 @@
 ## How to begin
-
 The ideal way to start using this package is to download a ready-made project for it.
 
 https://github.com/drago-ex/simple-project
 
-## Package contents
-
-Basic traits
-
+## Basic
 - Forms, for creating forms | [Documentation](https://github.com/nette/forms)
 
 ```php
@@ -17,13 +13,11 @@ $form = $this->forms();
 ````
 
 - Sessions | [Documentation](https://github.com/nette/http)
-
 ```php
 use Drago\Simple\Base\Sessions;
 
 $this->session();
 ````
-
 - Response | [Documentation](https://github.com/nette/http)
 
 ```php
@@ -51,7 +45,6 @@ $this->redirect('#');
 - Latte | [Documentation](https://github.com/nette/latte)
 
 The Latte class we pass through construct, then follow the documentation.
-
 ```php
 final class Home
 {
