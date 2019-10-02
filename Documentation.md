@@ -109,7 +109,7 @@ final class Home
 
 		$form->addSubmit('send', 'Send');
 		if ($form->isSuccess()) {
-			$this->flashMessage('Thank you, the message was sent successfully.');
+			$this->flashMessage('The message was sent successfully.');
 			$this->redirect('#');
 		}
 		return $form;
