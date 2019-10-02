@@ -28,7 +28,7 @@ $this->response();
 
 ## Components
 
-- Messages, the component includes `Drago\Simple\Base\Sessions` trait, so there is no need to use it in class.
+- Messages
 ```php
 use Drago\Simple\Component\Messages;
 
@@ -36,7 +36,7 @@ $this->flashMessage('Save message.');
 $this->getFlashMessage();
 ```
 
-- Redirect, the component includes `Drago\Simple\Component\Redirect` trait, so there is no need to use it in class.
+- Redirect
 ```php
 $this->redirect('#');
 ```
