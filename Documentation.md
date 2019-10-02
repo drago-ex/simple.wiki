@@ -4,7 +4,7 @@ The ideal way to start using this package is to download a ready-made project fo
 https://github.com/drago-ex/simple-project
 
 ## Basic
-- Forms, for creating forms | [Documentation](https://github.com/nette/forms)
+- Forms | [Documentation](https://github.com/nette/forms)
 
 ```php
 use Drago\Simple\Base\Forms;
