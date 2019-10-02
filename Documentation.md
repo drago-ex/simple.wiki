@@ -131,3 +131,10 @@ Latte template:
 {* form *}
 {$contact}
 ```
+
+## Project configuration
+Complete project settings can be found in [Bootstrap.php](https://github.com/drago-ex/simple-project/blob/master/app/Bootstrap.php) and [index.php](https://github.com/drago-ex/simple-project/blob/master/index.php)
+
+Documentation
+- https://github.com/nette/tracy
+- https://github.com/nette/robot-loader
