@@ -132,6 +132,9 @@ final class Home
 ```html
 <p n:if="$message">{$message}</p>
 
+{* path to root project *}
+{$basePath}
+
 {* form *}
 {$contact}
 ```
