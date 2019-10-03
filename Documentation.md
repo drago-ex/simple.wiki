@@ -60,6 +60,48 @@ Print the message in the template:
 <p n:if="$message">{$message}</p>
 ```
 
+**How to use translator**
+```
+composer require drago-ex/translator
+```
+
+We'll call the trait to detect the language:
+
+```php
+use Drago\Simple\Base\Requests;
+```
+
+Add a field of languages:
+```php
+/** @var array */
+private $lang = ['en', 'cs'];
+```
+
+Add this code to the constructor:
+
+```php
+$locale = $this->httpRequest()->detectLanguage($this->lang);
+$this->translator = new Translator(__DIR__ . '/locale/' . $locale . '.ini');
+```
+
+A language translation is expected:
+```
+/locale/en.ini 
+``` 
+
+```
+/locale/cs.ini
+```
+
+Latte filter registration:
+
+```php
+$translator = $this->translator;
+$this->latte->addFilter('translate', function ($message) use ($translator) {
+	return $translator->translate($message);
+});
+```
+
 **Project configuration**
 
 Complete project settings can be found in [Bootstrap.php](https://github.com/drago-ex/simple-project/blob/master/app/Bootstrap.php) and [index.php](https://github.com/drago-ex/simple-project/blob/master/index.php)
