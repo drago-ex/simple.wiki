@@ -10,7 +10,6 @@ https://github.com/drago-ex/simple-project
 - Drago\Simple\Base\Messages
 
 **Sessions**
-
 ```php
 use Drago\Simple\Base\Sessions;
 
@@ -19,7 +18,6 @@ $this->session();
 ```
 
 **Messages**
-
 ```php
 use Drago\Simple\Base\Messages;
 
@@ -31,7 +29,6 @@ $this->getFlashMessage();
 ```
 
 **Responses**
-
 ```php
 use Drago\Simple\Base\Responses;
 
