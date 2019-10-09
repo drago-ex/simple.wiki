@@ -9,3 +9,6 @@ $latte->onCompile[] = function () use ($latte) {
 	FormMacros::install($latte->getCompiler());
 };
 ```
+
+**Documentation**
+- https://github.com/nette/forms
