@@ -10,7 +10,7 @@ Set the language array:
 private $lang = ['en', 'cs'];
 ```
 
-Add this code to the constructor:
+Translator settings:
 
 ```php
 $locale = (new Request)->detectLanguage($this->lang);
