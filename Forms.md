@@ -4,7 +4,7 @@ composer require nette/forms
 ```
 
 Then add a latte filter.
-```
+```php
 $latte->onCompile[] = function () use ($latte) {
 	FormMacros::install($latte->getCompiler());
 };
