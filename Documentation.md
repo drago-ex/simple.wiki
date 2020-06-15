@@ -5,21 +5,21 @@ The ideal way to start using this package is to download a ready-made project fo
 https://github.com/drago-ex/simple-project
 
 **Basic traits**
-- Drago\Simple\Base\Sessions
-- Drago\Simple\Base\Responses
-- Drago\Simple\Base\Messages
+- Drago\Simple\Base\Session
+- Drago\Simple\Base\Response
+- Drago\Simple\Base\Message
 
-**Sessions**
+**Session**
 ```php
-use Drago\Simple\Base\Sessions;
+use Drago\Simple\Base\Session;
 
 // Get session class.
 $this->session();
 ```
 
-**Messages**
+**Message**
 ```php
-use Drago\Simple\Base\Messages;
+use Drago\Simple\Base\Message;
 
 // Save message to session.
 $this->flashMessage('Save message.');
@@ -28,9 +28,9 @@ $this->flashMessage('Save message.');
 $this->getFlashMessage();
 ```
 
-**Responses**
+**Response**
 ```php
-use Drago\Simple\Base\Responses;
+use Drago\Simple\Base\Response;
 
 $this->redirect('#');
 ```
